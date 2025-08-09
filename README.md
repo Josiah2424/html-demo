@@ -6,7 +6,7 @@ Projects
 Description: Design a role-based layout using only HTML. The page should simulate a dashboard for an Admin, Editor, and Visitor, each with distinct navigation, form elements, tabular data, and sectioning.
 Requirements:
 
-Use only semantic tags (<nav>, <section>, <article>, <aside>, <footer>, etc.).
+`Use only semantic tags (<nav>, <section>, <article>, <aside>, <footer>, etc.)`
 
 Simulate role switching using nested <details> and <summary> tags.
 
